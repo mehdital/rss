@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:40:11.230Z",
+  "generatedAt": "2026-11-29T14:40:28.072Z",
   "items": [
     {
       "id": "tag:github.com,2008:Repository/24195339/v22.3.1",
@@ -82,9 +82,9 @@
       "tags": []
     },
     {
-      "id": "https://spring.io/blog/2026/11/20/spring-cloud-2026-0-0-has-been-released",
-      "title": "Spring Cloud 2026.0.0 (aka Paddington) Has Been Released",
-      "url": "https://spring.io/blog/2026/11/20/spring-cloud-2026-0-0-has-been-released",
+      "id": "https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released",
+      "title": "Spring Cloud 2025.1.5 (aka Oakwood) Has Been Released",
+      "url": "https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "summary": "",
       "sourceId": "spring-releases",
