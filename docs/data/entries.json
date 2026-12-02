@@ -1,15 +1,37 @@
 {
-  "generatedAt": "2026-11-30T17:38:07.215Z",
+  "generatedAt": "2026-12-02T00:35:51.676Z",
   "items": [
     {
-      "id": "tag:github.com,2008:Repository/24195339/v22.3.1",
-      "title": "22.3.1",
-      "url": "https://github.com/angular/angular/releases/tag/v22.3.1",
-      "publishedAt": "2026-11-25T18:37:21.000Z",
-      "summary": "animations Commit Description avoid closure over hostElement in createRenderer common Commit Description preserve text fragments during same-path navigation compiler Commit Description correctly resolve references to arrow function parameters length-prefix string literals and quoted map keys in ConstantPool keys only s",
+      "id": "tag:github.com,2008:Repository/24195339/v22.4.0-next.0",
+      "title": "22.4.0-next.0",
+      "url": "https://github.com/angular/angular/releases/tag/v22.4.0-next.0",
+      "publishedAt": "2026-12-01T22:10:48.000Z",
+      "summary": "compiler Commit Description update type signatures for partial compilation functions",
       "sourceId": "angular-releases",
       "sourceName": "Angular (GitHub Releases)",
       "tech": "Angular",
+      "tags": []
+    },
+    {
+      "id": "tag:github.com,2008:Repository/24195339/v22.3.2",
+      "title": "22.3.2",
+      "url": "https://github.com/angular/angular/releases/tag/v22.3.2",
+      "publishedAt": "2026-12-01T22:05:31.000Z",
+      "summary": "animations Commit Description avoid closure over hostElement in createRenderer common Commit Description normalize the exponent when rounding carries in exponential notation preserve text fragments during same-path navigation compiler Commit Description correctly resolve references to arrow function parameters length-p",
+      "sourceId": "angular-releases",
+      "sourceName": "Angular (GitHub Releases)",
+      "tech": "Angular",
+      "tags": []
+    },
+    {
+      "id": "https://foojay.io/today/spring-boot-4-2/",
+      "title": "Spring Boot 4.2 Is Out. What Will Change If You Just Bump the Version?",
+      "url": "https://foojay.io/today/spring-boot-4-2/",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "Hi everyone! My name is Mikhail Polivakha, and I am the technical lead of the Axelix project, an AI Native platform for Java development. On November 19, Spring Boot 4.2.0 came out. AMQP 1.0 has appeared in it, executable JARs now start faster, and RestTemplate has officially begun its path to removal. Imagine that you",
+      "sourceId": "foojay-release-notes",
+      "sourceName": "Foojay (Release Notes)",
+      "tech": "Java",
       "tags": []
     },
     {
@@ -300,17 +322,6 @@
       "url": "https://github.com/angular/angular/releases/tag/v20.3.35",
       "publishedAt": "2026-11-02T22:08:33.000Z",
       "summary": "upgrade Commit Description only compile the template contents of a downgraded component",
-      "sourceId": "angular-releases",
-      "sourceName": "Angular (GitHub Releases)",
-      "tech": "Angular",
-      "tags": []
-    },
-    {
-      "id": "tag:github.com,2008:Repository/24195339/v22.3.0-next.3",
-      "title": "22.3.0-next.3",
-      "url": "https://github.com/angular/angular/releases/tag/v22.3.0-next.3",
-      "publishedAt": "2026-10-29T17:51:29.000Z",
-      "summary": "compiler Commit Description avoid treating attributes with object prototype names as being translated default to Eager change detection for pre-v22 libraries in JIT report errors for malformed template literal interpolations skip escaped characters when looking for comments in expressions compiler-cli Commit Descriptio",
       "sourceId": "angular-releases",
       "sourceName": "Angular (GitHub Releases)",
       "tech": "Angular",
@@ -717,17 +728,6 @@
       "url": "https://foojay.io/today/boxlang-rss-full-featured-rss-atom-feed-module-for-boxlang/",
       "publishedAt": "2025-12-02T11:19:11.000Z",
       "summary": "We’re thrilled to announce the release of bx-rss, a comprehensive RSS and Atom feed module that brings powerful syndication capabilities to BoxLang! Whether you’re building a content aggregator, publishing a podcast, or exposing your application’s data as feeds, bx-rss makes it incredibly simple. Thanks To Ray Camden I",
-      "sourceId": "foojay-release-notes",
-      "sourceName": "Foojay (Release Notes)",
-      "tech": "Java",
-      "tags": []
-    },
-    {
-      "id": "https://foojay.io/today/boxlang-redis-has-landed-enterprise-grade-caching-pub-sub-and-distributed-locking/",
-      "title": "BoxLang Redis Has Landed: Enterprise-Grade Caching, Pub/Sub, and Distributed Locking",
-      "url": "https://foojay.io/today/boxlang-redis-has-landed-enterprise-grade-caching-pub-sub-and-distributed-locking/",
-      "publishedAt": "2025-11-25T09:33:34.000Z",
-      "summary": "We’re thrilled to announce the release of the BoxLang Redis Module (bx-redis) - a powerful addition to BoxLang that brings enterprise-grade Redis functionality directly into your applications. Whether you’re building distributed systems, implementing real-time messaging, or need high-performance caching, this module ha",
       "sourceId": "foojay-release-notes",
       "sourceName": "Foojay (Release Notes)",
       "tech": "Java",
