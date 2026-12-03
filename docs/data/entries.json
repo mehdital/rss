@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-02T00:35:51.676Z",
+  "generatedAt": "2026-12-03T05:46:49.588Z",
   "items": [
+    {
+      "id": "tag:github.com,2008:Repository/24195339/v20.3.36",
+      "title": "20.3.36",
+      "url": "https://github.com/angular/angular/releases/tag/v20.3.36",
+      "publishedAt": "2026-12-02T16:05:23.000Z",
+      "summary": "upgrade Commit Description capture downgraded component template contents during compile",
+      "sourceId": "angular-releases",
+      "sourceName": "Angular (GitHub Releases)",
+      "tech": "Angular",
+      "tags": []
+    },
+    {
+      "id": "tag:github.com,2008:Repository/24195339/v21.2.27",
+      "title": "21.2.27",
+      "url": "https://github.com/angular/angular/releases/tag/v21.2.27",
+      "publishedAt": "2026-12-02T15:47:19.000Z",
+      "summary": "upgrade Commit Description capture downgraded component template contents during compile",
+      "sourceId": "angular-releases",
+      "sourceName": "Angular (GitHub Releases)",
+      "tech": "Angular",
+      "tags": []
+    },
+    {
+      "id": "https://foojay.io/today/quarkus-4-whats-new-and-migration-guide/",
+      "title": "Quarkus 4 Is Here: What Changes, What Breaks, and Why You Should Care",
+      "url": "https://foojay.io/today/quarkus-4-whats-new-and-migration-guide/",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "A New Major, Finally You probably know by now that I’m a Quarkus fan (this very blog runs on Quarkus and Roq), so take my enthusiasm as it may. I first heard Quarkus 4 was coming almost a year ago, in a Quarkus community call, before the roadmap was even published. I’ve been looking forward to it since, and on November",
+      "sourceId": "foojay-release-notes",
+      "sourceName": "Foojay (Release Notes)",
+      "tech": "Java",
+      "tags": []
+    },
     {
       "id": "tag:github.com,2008:Repository/24195339/v22.4.0-next.0",
       "title": "22.4.0-next.0",
@@ -71,17 +104,6 @@
       ]
     },
     {
-      "id": "https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now",
-      "title": "Spring AI 2.1.0 GA and 2.0.3 GA Available Now",
-      "url": "https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now",
-      "publishedAt": "2026-11-20T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "spring-releases",
-      "sourceName": "Spring Blog (Releases)",
-      "tech": "Java",
-      "tags": []
-    },
-    {
       "id": "https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now",
       "title": "Spring Boot 4.0.10 available now",
       "url": "https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now",
@@ -107,6 +129,17 @@
       "id": "https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released",
       "title": "Spring Cloud 2025.1.5 (aka Oakwood) Has Been Released",
       "url": "https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "spring-releases",
+      "sourceName": "Spring Blog (Releases)",
+      "tech": "Java",
+      "tags": []
+    },
+    {
+      "id": "https://spring.io/blog/2026/11/20/spring-cloud-2026-0-0-has-been-released",
+      "title": "Spring Cloud 2026.0.0 (aka Paddington) Has Been Released",
+      "url": "https://spring.io/blog/2026/11/20/spring-cloud-2026-0-0-has-been-released",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "summary": "",
       "sourceId": "spring-releases",
@@ -303,28 +336,6 @@
       "sourceId": "foojay-release-notes",
       "sourceName": "Foojay (Release Notes)",
       "tech": "Java",
-      "tags": []
-    },
-    {
-      "id": "tag:github.com,2008:Repository/24195339/v21.2.26",
-      "title": "21.2.26",
-      "url": "https://github.com/angular/angular/releases/tag/v21.2.26",
-      "publishedAt": "2026-11-02T22:35:58.000Z",
-      "summary": "upgrade Commit Description only compile the template contents of a downgraded component",
-      "sourceId": "angular-releases",
-      "sourceName": "Angular (GitHub Releases)",
-      "tech": "Angular",
-      "tags": []
-    },
-    {
-      "id": "tag:github.com,2008:Repository/24195339/v20.3.35",
-      "title": "20.3.35",
-      "url": "https://github.com/angular/angular/releases/tag/v20.3.35",
-      "publishedAt": "2026-11-02T22:08:33.000Z",
-      "summary": "upgrade Commit Description only compile the template contents of a downgraded component",
-      "sourceId": "angular-releases",
-      "sourceName": "Angular (GitHub Releases)",
-      "tech": "Angular",
       "tags": []
     },
     {
@@ -717,17 +728,6 @@
       "url": "https://foojay.io/today/java-25-whats-new/",
       "publishedAt": "2025-12-03T09:02:49.000Z",
       "summary": "This article was first published in my personal blog: Java 25: What’s new? and is part of a serie on what’s new on the last versions of Java. Now that Java 25 is out, it’s time to walk through all the functionalities that bring to us, developers, this new version. Java 25 is the new Long-Term Support (LTS) version, con",
-      "sourceId": "foojay-release-notes",
-      "sourceName": "Foojay (Release Notes)",
-      "tech": "Java",
-      "tags": []
-    },
-    {
-      "id": "https://foojay.io/today/boxlang-rss-full-featured-rss-atom-feed-module-for-boxlang/",
-      "title": "BoxLang RSS: Full-Featured RSS/Atom Feed Module for BoxLang",
-      "url": "https://foojay.io/today/boxlang-rss-full-featured-rss-atom-feed-module-for-boxlang/",
-      "publishedAt": "2025-12-02T11:19:11.000Z",
-      "summary": "We’re thrilled to announce the release of bx-rss, a comprehensive RSS and Atom feed module that brings powerful syndication capabilities to BoxLang! Whether you’re building a content aggregator, publishing a podcast, or exposing your application’s data as feeds, bx-rss makes it incredibly simple. Thanks To Ray Camden I",
       "sourceId": "foojay-release-notes",
       "sourceName": "Foojay (Release Notes)",
       "tech": "Java",
