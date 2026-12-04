@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:46:49.588Z",
+  "generatedAt": "2026-12-04T06:29:00.871Z",
   "items": [
     {
       "id": "tag:github.com,2008:Repository/24195339/v20.3.36",
@@ -126,9 +126,9 @@
       "tags": []
     },
     {
-      "id": "https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released",
-      "title": "Spring Cloud 2025.1.5 (aka Oakwood) Has Been Released",
-      "url": "https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released",
+      "id": "https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now",
+      "title": "Spring AI 2.1.0 GA and 2.0.3 GA Available Now",
+      "url": "https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "summary": "",
       "sourceId": "spring-releases",
@@ -137,9 +137,9 @@
       "tags": []
     },
     {
-      "id": "https://spring.io/blog/2026/11/20/spring-cloud-2026-0-0-has-been-released",
-      "title": "Spring Cloud 2026.0.0 (aka Paddington) Has Been Released",
-      "url": "https://spring.io/blog/2026/11/20/spring-cloud-2026-0-0-has-been-released",
+      "id": "https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released",
+      "title": "Spring Cloud 2025.1.5 (aka Oakwood) Has Been Released",
+      "url": "https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "summary": "",
       "sourceId": "spring-releases",
