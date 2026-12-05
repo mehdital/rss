@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-04T06:29:00.871Z",
+  "generatedAt": "2026-12-05T14:49:30.720Z",
   "items": [
+    {
+      "id": "tag:github.com,2008:Repository/36891867/v21.2.32",
+      "title": "21.2.32",
+      "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.32",
+      "publishedAt": "2026-12-04T14:46:39.000Z",
+      "summary": "@angular/cli Commit Description bump yargs to 18.2.0 @angular/ssr Commit Description wrap non-Error values thrown while rendering wrap non-Error values thrown while rendering in CommonEngine",
+      "sourceId": "angular-cli-releases",
+      "sourceName": "Angular CLI (GitHub Releases)",
+      "tech": "Angular",
+      "tags": []
+    },
     {
       "id": "tag:github.com,2008:Repository/24195339/v20.3.36",
       "title": "20.3.36",
@@ -104,6 +115,17 @@
       ]
     },
     {
+      "id": "https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now",
+      "title": "Spring AI 2.1.0 GA and 2.0.3 GA Available Now",
+      "url": "https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "spring-releases",
+      "sourceName": "Spring Blog (Releases)",
+      "tech": "Java",
+      "tags": []
+    },
+    {
       "id": "https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now",
       "title": "Spring Boot 4.0.10 available now",
       "url": "https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now",
@@ -126,20 +148,9 @@
       "tags": []
     },
     {
-      "id": "https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now",
-      "title": "Spring AI 2.1.0 GA and 2.0.3 GA Available Now",
-      "url": "https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now",
-      "publishedAt": "2026-11-20T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "spring-releases",
-      "sourceName": "Spring Blog (Releases)",
-      "tech": "Java",
-      "tags": []
-    },
-    {
-      "id": "https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released",
-      "title": "Spring Cloud 2025.1.5 (aka Oakwood) Has Been Released",
-      "url": "https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released",
+      "id": "https://spring.io/blog/2026/11/20/spring-cloud-2026-0-0-has-been-released",
+      "title": "Spring Cloud 2026.0.0 (aka Paddington) Has Been Released",
+      "url": "https://spring.io/blog/2026/11/20/spring-cloud-2026-0-0-has-been-released",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "summary": "",
       "sourceId": "spring-releases",
@@ -336,17 +347,6 @@
       "sourceId": "foojay-release-notes",
       "sourceName": "Foojay (Release Notes)",
       "tech": "Java",
-      "tags": []
-    },
-    {
-      "id": "tag:github.com,2008:Repository/36891867/v22.3.0-next.4",
-      "title": "22.3.0-next.4",
-      "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.4",
-      "publishedAt": "2026-10-28T10:05:41.000Z",
-      "summary": "@schematics/angular Commit Description avoid adding web worker snippet to server configuration files ignore non-workspace stylesheet entries when adding Tailwind include the SSR entry file in the trust-proxy-headers migration include the type separator in the class spec import keep the default getter access type of spy",
-      "sourceId": "angular-cli-releases",
-      "sourceName": "Angular CLI (GitHub Releases)",
-      "tech": "Angular",
       "tags": []
     },
     {
