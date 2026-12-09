@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-08T17:20:25.254Z",
+  "generatedAt": "2026-12-09T19:32:55.327Z",
   "items": [
+    {
+      "id": "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released",
+      "title": "Spring Tools 5.5.0 released",
+      "url": "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "spring-releases",
+      "sourceName": "Spring Blog (Releases)",
+      "tech": "Java",
+      "tags": []
+    },
+    {
+      "id": "https://foojay.io/today/mongodb-extension-for-hibernate-orm-is-now-ga/",
+      "title": "MongoDB Extension for Hibernate ORM Is Now GA: What Java Developers Should Know",
+      "url": "https://foojay.io/today/mongodb-extension-for-hibernate-orm-is-now-ga/",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "MongoDB recently announced the General Availability (GA) of the MongoDB Extension for Hibernate ORM. In this article, we’ll explore the key features Java developers should know about. With this release, developers can take advantage of new capabilities such as JOIN support and optimistic locking, while continuing to us",
+      "sourceId": "foojay-release-notes",
+      "sourceName": "Foojay (Release Notes)",
+      "tech": "Java",
+      "tags": []
+    },
     {
       "id": "tag:github.com,2008:Repository/36891867/v21.2.32",
       "title": "21.2.32",
@@ -115,9 +137,9 @@
       ]
     },
     {
-      "id": "https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now",
-      "title": "Spring AI 2.1.0 GA and 2.0.3 GA Available Now",
-      "url": "https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now",
+      "id": "https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now",
+      "title": "Spring Boot 4.0.10 available now",
+      "url": "https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "summary": "",
       "sourceId": "spring-releases",
@@ -140,17 +162,6 @@
       "id": "https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released",
       "title": "Spring Cloud 2025.1.5 (aka Oakwood) Has Been Released",
       "url": "https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released",
-      "publishedAt": "2026-11-20T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "spring-releases",
-      "sourceName": "Spring Blog (Releases)",
-      "tech": "Java",
-      "tags": []
-    },
-    {
-      "id": "https://spring.io/blog/2026/11/20/spring-cloud-2026-0-0-has-been-released",
-      "title": "Spring Cloud 2026.0.0 (aka Paddington) Has Been Released",
-      "url": "https://spring.io/blog/2026/11/20/spring-cloud-2026-0-0-has-been-released",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "summary": "",
       "sourceId": "spring-releases",
@@ -717,17 +728,6 @@
       "url": "https://foojay.io/today/more-java-from-azul/",
       "publishedAt": "2025-12-10T17:14:23.000Z",
       "summary": "Azul is a company focused purely on Java through builds of OpenJDK, in the form of Platform Core, and our high-performance Java platform (including JVM), Platform Prime. We build on these with Intelligence Cloud to deliver precise information about security vulnerabilities in running code, unused code and an inventory ",
-      "sourceId": "foojay-release-notes",
-      "sourceName": "Foojay (Release Notes)",
-      "tech": "Java",
-      "tags": []
-    },
-    {
-      "id": "https://foojay.io/today/java-25-whats-new/",
-      "title": "Java 25: What's New?",
-      "url": "https://foojay.io/today/java-25-whats-new/",
-      "publishedAt": "2025-12-03T09:02:49.000Z",
-      "summary": "This article was first published in my personal blog: Java 25: What’s new? and is part of a serie on what’s new on the last versions of Java. Now that Java 25 is out, it’s time to walk through all the functionalities that bring to us, developers, this new version. Java 25 is the new Long-Term Support (LTS) version, con",
       "sourceId": "foojay-release-notes",
       "sourceName": "Foojay (Release Notes)",
       "tech": "Java",
