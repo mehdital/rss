@@ -1,6 +1,72 @@
 {
-  "generatedAt": "2026-12-09T19:32:55.327Z",
+  "generatedAt": "2026-12-10T21:31:37.286Z",
   "items": [
+    {
+      "id": "tag:github.com,2008:Repository/24195339/vsix-22.3.0",
+      "title": "VSCode Extension: 22.3.0",
+      "url": "https://github.com/angular/angular/releases/tag/vsix-22.3.0",
+      "publishedAt": "2026-12-10T20:46:00.000Z",
+      "summary": "perf(vscode-extension): deduplicate in-flight isInAngularProject requests (#72380) (39ab6471b6) perf(vscode-extension): check position guards before isInAngularProject RPC (#72380) (7ea2d66f0a) fix(language-service): iterate all attributes in selectorAttributes (733a94a96c) fix(language-service): resolve symbols for in",
+      "sourceId": "angular-releases",
+      "sourceName": "Angular (GitHub Releases)",
+      "tech": "Angular",
+      "tags": []
+    },
+    {
+      "id": "tag:github.com,2008:Repository/36891867/v21.2.33",
+      "title": "21.2.33",
+      "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.33",
+      "publishedAt": "2026-12-10T20:00:04.000Z",
+      "summary": "@angular/ssr Commit Description harden proxy and host header parsing and validation",
+      "sourceId": "angular-cli-releases",
+      "sourceName": "Angular CLI (GitHub Releases)",
+      "tech": "Angular",
+      "tags": []
+    },
+    {
+      "id": "tag:github.com,2008:Repository/24195339/v22.4.0-next.1",
+      "title": "22.4.0-next.1",
+      "url": "https://github.com/angular/angular/releases/tag/v22.4.0-next.1",
+      "publishedAt": "2026-12-10T00:23:05.000Z",
+      "summary": "common Commit Description ignore repeated calls to the onUrlChange cleanup function compiler Commit Description avoid mutating references in JIT identifierName compiler-cli Commit Description avoid rootDirs fallback when canonicalizing host paths do not drop statically resolved dependencies during partial compilation e",
+      "sourceId": "angular-releases",
+      "sourceName": "Angular (GitHub Releases)",
+      "tech": "Angular",
+      "tags": []
+    },
+    {
+      "id": "tag:github.com,2008:Repository/24195339/v22.3.3",
+      "title": "22.3.3",
+      "url": "https://github.com/angular/angular/releases/tag/v22.3.3",
+      "publishedAt": "2026-12-09T23:46:34.000Z",
+      "summary": "common Commit Description ignore repeated calls to the onUrlChange cleanup function compiler Commit Description avoid mutating references in JIT identifierName compiler-cli Commit Description visit classes in post-order in ng-analyze core Commit Description account for spread arguments in JIT reflection avoid leaking T",
+      "sourceId": "angular-releases",
+      "sourceName": "Angular (GitHub Releases)",
+      "tech": "Angular",
+      "tags": []
+    },
+    {
+      "id": "tag:github.com,2008:Repository/24195339/zone.js-0.16.4",
+      "title": "zone.js-0.16.4",
+      "url": "https://github.com/angular/angular/releases/tag/zone.js-0.16.4",
+      "publishedAt": "2026-12-09T22:51:05.000Z",
+      "summary": "release: cut the zone.js-0.16.4 release (#72411)",
+      "sourceId": "angular-releases",
+      "sourceName": "Angular (GitHub Releases)",
+      "tech": "Angular",
+      "tags": []
+    },
+    {
+      "id": "tag:github.com,2008:Repository/36891867/v22.3.1",
+      "title": "22.3.1",
+      "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.1",
+      "publishedAt": "2026-12-09T20:31:47.000Z",
+      "summary": "@schematics/angular Commit Description skip NgModules without bootstrap when resolving the app component @angular/cli Commit Description respect pnpm minimumReleaseAgeExclude in ng update validate path options against MCP roots in host execution @angular/build Commit Description clear stale component updates on dev-ser",
+      "sourceId": "angular-cli-releases",
+      "sourceName": "Angular CLI (GitHub Releases)",
+      "tech": "Angular",
+      "tags": []
+    },
     {
       "id": "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released",
       "title": "Spring Tools 5.5.0 released",
@@ -258,28 +324,6 @@
       "tags": []
     },
     {
-      "id": "tag:github.com,2008:Repository/24195339/v22.3.0-rc.0",
-      "title": "22.3.0-rc.0",
-      "url": "https://github.com/angular/angular/releases/tag/v22.3.0-rc.0",
-      "publishedAt": "2026-11-12T00:07:41.000Z",
-      "summary": "animations Commit Description memory leak in renderer common Commit Description omit empty arrays from HttpParams restore natural order when KeyValuePipe compareFn changes to null compiler Commit Description report unknown property bindings on explicit ng-template elements convert &ngsp; to a space inside ngNonBindable",
-      "sourceId": "angular-releases",
-      "sourceName": "Angular (GitHub Releases)",
-      "tech": "Angular",
-      "tags": []
-    },
-    {
-      "id": "tag:github.com,2008:Repository/24195339/v22.2.6",
-      "title": "22.2.6",
-      "url": "https://github.com/angular/angular/releases/tag/v22.2.6",
-      "publishedAt": "2026-11-12T00:01:30.000Z",
-      "summary": "animations Commit Description memory leak in renderer common Commit Description omit empty arrays from HttpParams restore natural order when KeyValuePipe compareFn changes to null compiler Commit Description convert &ngsp; to a space inside ngNonBindable handle void expressions in constant literals report errors at arr",
-      "sourceId": "angular-releases",
-      "sourceName": "Angular (GitHub Releases)",
-      "tech": "Angular",
-      "tags": []
-    },
-    {
       "id": "https://foojay.io/today/java-27-whats-new/",
       "title": "Java 27: What’s New?",
       "url": "https://foojay.io/today/java-27-whats-new/",
@@ -288,17 +332,6 @@
       "sourceId": "foojay-release-notes",
       "sourceName": "Foojay (Release Notes)",
       "tech": "Java",
-      "tags": []
-    },
-    {
-      "id": "tag:github.com,2008:Repository/24195339/v22.2.5",
-      "title": "22.2.5",
-      "url": "https://github.com/angular/angular/releases/tag/v22.2.5",
-      "publishedAt": "2026-11-06T19:37:09.000Z",
-      "summary": "core Commit Description add debugName option to rxResource escape comment markers which share characters remove attribute when img/video attr.src is null or undefined forms Commit Description reflect required validators in compat fields support updateOn blur and submit for custom FormValueControl avoid creating unused ",
-      "sourceId": "angular-releases",
-      "sourceName": "Angular (GitHub Releases)",
-      "tech": "Angular",
       "tags": []
     },
     {
@@ -315,39 +348,6 @@
         "angular-weekly",
         "angular"
       ]
-    },
-    {
-      "id": "tag:github.com,2008:Repository/24195339/v22.3.0-next.4",
-      "title": "22.3.0-next.4",
-      "url": "https://github.com/angular/angular/releases/tag/v22.3.0-next.4",
-      "publishedAt": "2026-11-05T23:00:46.000Z",
-      "summary": "compiler Commit Description avoid compilation errors for invalid tracking functions avoid producing type errors for invalid @let usages compiler-cli Commit Description add explicit type to propDecorators add validation for defer in local compilation mode do not decorate signal APIs in preprocessor emit namespace import",
-      "sourceId": "angular-releases",
-      "sourceName": "Angular (GitHub Releases)",
-      "tech": "Angular",
-      "tags": []
-    },
-    {
-      "id": "tag:github.com,2008:Repository/36891867/v22.3.0-next.5",
-      "title": "22.3.0-next.5",
-      "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-next.5",
-      "publishedAt": "2026-11-05T00:11:35.000Z",
-      "summary": "@schematics/angular Commit Description add a TODO for spy strategies configured with withArgs in refactor-jasmine-vitest do not drop callThrough() on existing spies in refactor-jasmine-vitest generate pnpm-workspace.yaml with allowBuilds for pnpm projects keep existing worker tsconfig when generating another web worker",
-      "sourceId": "angular-cli-releases",
-      "sourceName": "Angular CLI (GitHub Releases)",
-      "tech": "Angular",
-      "tags": []
-    },
-    {
-      "id": "tag:github.com,2008:Repository/36891867/v22.2.6",
-      "title": "22.2.6",
-      "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.6",
-      "publishedAt": "2026-11-04T22:41:48.000Z",
-      "summary": "@schematics/angular Commit Description add a TODO for spy strategies configured with withArgs in refactor-jasmine-vitest do not drop callThrough() on existing spies in refactor-jasmine-vitest generate pnpm-workspace.yaml with allowBuilds for pnpm projects keep existing worker tsconfig when generating another web worker",
-      "sourceId": "angular-cli-releases",
-      "sourceName": "Angular CLI (GitHub Releases)",
-      "tech": "Angular",
-      "tags": []
     },
     {
       "id": "https://foojay.io/today/cheerpj-5-java-21-25-in-the-browser/",
