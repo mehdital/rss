@@ -1,6 +1,32 @@
 {
-  "generatedAt": "2026-12-10T21:31:37.286Z",
+  "generatedAt": "2026-12-11T22:33:49.569Z",
   "items": [
+    {
+      "id": "https://medium.com/p/ac07050176d7",
+      "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery ⚡",
+      "url": "https://blog.angular.dev/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-mastery-ac07050176d7?source=rss----447683c3d9a3---4",
+      "publishedAt": "2026-12-11T15:01:06.000Z",
+      "summary": "",
+      "sourceId": "angular-blog",
+      "sourceName": "Angular Blog",
+      "tech": "Angular",
+      "tags": [
+        "angular",
+        "angular-weekly",
+        "angular-newsletter"
+      ]
+    },
+    {
+      "id": "tag:github.com,2008:Repository/36891867/v22.4.0-next.0",
+      "title": "22.4.0-next.0",
+      "url": "https://github.com/angular/angular-cli/releases/tag/v22.4.0-next.0",
+      "publishedAt": "2026-12-10T21:41:55.000Z",
+      "summary": "@angular/cli Commit Description forward arguments after -- to supporting builders preserve all arguments following -- @angular/build Commit Description add runnerArgs option to unit-test builder apply build conditions to dev server prebundling (#34854) apply build conditions to the Karma unit-test runner (#34854) apply",
+      "sourceId": "angular-cli-releases",
+      "sourceName": "Angular CLI (GitHub Releases)",
+      "tech": "Angular",
+      "tags": []
+    },
     {
       "id": "tag:github.com,2008:Repository/24195339/vsix-22.3.0",
       "title": "VSCode Extension: 22.3.0",
@@ -203,6 +229,17 @@
       ]
     },
     {
+      "id": "https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now",
+      "title": "Spring AI 2.1.0 GA and 2.0.3 GA Available Now",
+      "url": "https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "spring-releases",
+      "sourceName": "Spring Blog (Releases)",
+      "tech": "Java",
+      "tags": []
+    },
+    {
       "id": "https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now",
       "title": "Spring Boot 4.0.10 available now",
       "url": "https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now",
@@ -217,17 +254,6 @@
       "id": "https://spring.io/blog/2026/11/20/spring-boot-4-1-3-available-now",
       "title": "Spring Boot 4.1.3 available now",
       "url": "https://spring.io/blog/2026/11/20/spring-boot-4-1-3-available-now",
-      "publishedAt": "2026-11-20T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "spring-releases",
-      "sourceName": "Spring Blog (Releases)",
-      "tech": "Java",
-      "tags": []
-    },
-    {
-      "id": "https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released",
-      "title": "Spring Cloud 2025.1.5 (aka Oakwood) Has Been Released",
-      "url": "https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "summary": "",
       "sourceId": "spring-releases",
@@ -284,17 +310,6 @@
       "title": "21.2.30",
       "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.30",
       "publishedAt": "2026-11-12T14:33:04.000Z",
-      "summary": "@angular/build Commit Description elide non-value aliases and remaining type-only AST constructs @ngtools/webpack Commit Description elide imports used only in type re-exports or type declarations elide non-value aliases and remaining type-only AST constructs",
-      "sourceId": "angular-cli-releases",
-      "sourceName": "Angular CLI (GitHub Releases)",
-      "tech": "Angular",
-      "tags": []
-    },
-    {
-      "id": "tag:github.com,2008:Repository/36891867/v20.3.43",
-      "title": "20.3.43",
-      "url": "https://github.com/angular/angular-cli/releases/tag/v20.3.43",
-      "publishedAt": "2026-11-12T14:22:39.000Z",
       "summary": "@angular/build Commit Description elide non-value aliases and remaining type-only AST constructs @ngtools/webpack Commit Description elide imports used only in type re-exports or type declarations elide non-value aliases and remaining type-only AST constructs",
       "sourceId": "angular-cli-releases",
       "sourceName": "Angular CLI (GitHub Releases)",
@@ -509,19 +524,6 @@
         "angular-newsletter",
         "angular",
         "angular-weekly"
-      ]
-    },
-    {
-      "id": "https://medium.com/p/ebc715561ca1",
-      "title": "Free Book Chapters, Better Testing Control, and Smart MCP Configuration!",
-      "url": "https://blog.angular.dev/free-book-chapters-better-testing-control-and-smart-mcp-configuration-ebc715561ca1?source=rss----447683c3d9a3---4",
-      "publishedAt": "2026-07-31T15:20:46.000Z",
-      "summary": "",
-      "sourceId": "angular-blog",
-      "sourceName": "Angular Blog",
-      "tech": "Angular",
-      "tags": [
-        "angular"
       ]
     },
     {
