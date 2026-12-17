@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-16T16:25:14.337Z",
+  "generatedAt": "2026-12-17T11:59:45.570Z",
   "items": [
+    {
+      "id": "tag:github.com,2008:Repository/24195339/v22.3.4",
+      "title": "22.3.4",
+      "url": "https://github.com/angular/angular/releases/tag/v22.3.4",
+      "publishedAt": "2026-12-16T23:49:29.000Z",
+      "summary": "common Commit Description do not fetch unloaded lazy images when NgOptimizedImage is destroyed compiler-cli Commit Description inline external resources for aliased @Component in class metadata suggest exposing file and global symbols in ngp template diagnostics suggest exposing file and global symbols used in template",
+      "sourceId": "angular-releases",
+      "sourceName": "Angular (GitHub Releases)",
+      "tech": "Angular",
+      "tags": []
+    },
+    {
+      "id": "tag:github.com,2008:Repository/36891867/v22.3.2",
+      "title": "22.3.2",
+      "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.2",
+      "publishedAt": "2026-12-16T18:52:40.000Z",
+      "summary": "@angular/build Commit Description apply build conditions to dev server prebundling apply build conditions to the Karma unit-test runner apply build conditions to the Vitest runner @angular/ssr Commit Description compare the whole language subtag when matching the preferred locale reject backslashes and dot segments in ",
+      "sourceId": "angular-cli-releases",
+      "sourceName": "Angular CLI (GitHub Releases)",
+      "tech": "Angular",
+      "tags": []
+    },
     {
       "id": "tag:github.com,2008:Repository/36891867/v22.4.0-next.1",
       "title": "22.4.0-next.1",
@@ -306,33 +328,11 @@
       "tags": []
     },
     {
-      "id": "tag:github.com,2008:Repository/24195339/v22.2.7",
-      "title": "22.2.7",
-      "url": "https://github.com/angular/angular/releases/tag/v22.2.7",
-      "publishedAt": "2026-11-18T19:14:30.000Z",
-      "summary": "core Commit Description suppress hydration warnings in test environments throw NG0502 instead of a TypeError when a hydration comment is missing throw NG0512 instead of TypeError when hydration text node is missing forms Commit Description format Date min/max for controls with a ControlValueAccessor",
-      "sourceId": "angular-releases",
-      "sourceName": "Angular (GitHub Releases)",
-      "tech": "Angular",
-      "tags": []
-    },
-    {
       "id": "tag:github.com,2008:Repository/36891867/v22.3.0-rc.0",
       "title": "22.3.0-rc.0",
       "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-rc.0",
       "publishedAt": "2026-11-12T14:03:01.000Z",
       "summary": "@angular/cli Commit Description fix pnpm-workspace.yaml sanitization when using pnpm patches report the worktree-local cache in ng cache info support array options defined in oneOf schemas @schematics/angular Commit Description use library builder and add entry-point schematic add the missing vi import for toHaveBeenCa",
-      "sourceId": "angular-cli-releases",
-      "sourceName": "Angular CLI (GitHub Releases)",
-      "tech": "Angular",
-      "tags": []
-    },
-    {
-      "id": "tag:github.com,2008:Repository/36891867/v22.2.7",
-      "title": "22.2.7",
-      "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.7",
-      "publishedAt": "2026-11-12T13:32:42.000Z",
-      "summary": "@schematics/angular Commit Description add the missing vi import for toHaveBeenCalledBefore in refactor-jasmine-vitest @angular/cli Commit Description fix pnpm-workspace.yaml sanitization when using pnpm patches report the worktree-local cache in ng cache info @angular-devkit/schematics Commit Description do not ignore",
       "sourceId": "angular-cli-releases",
       "sourceName": "Angular CLI (GitHub Releases)",
       "tech": "Angular",
