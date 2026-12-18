@@ -1,6 +1,94 @@
 {
-  "generatedAt": "2026-12-17T11:59:45.570Z",
+  "generatedAt": "2026-12-18T11:42:26.737Z",
   "items": [
+    {
+      "id": "https://foojay.io/today/more-log4j2-2-2-0-released/",
+      "title": "more-log4j2-2.2.0 has been released",
+      "url": "https://foojay.io/today/more-log4j2-2-2-0-released/",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "more-log4j2 is a small library with additional filters and appenders for log4j2. It can also help with testing since it implements log-captor like APIs, however without forcing logback on you. I have spent quite some time hardening the implementation after doing an extensive review of the entire code-base with Claude F",
+      "sourceId": "foojay-release-notes",
+      "sourceName": "Foojay (Release Notes)",
+      "tech": "Java",
+      "tags": []
+    },
+    {
+      "id": "tag:github.com,2008:Repository/24195339/v21.2.28",
+      "title": "21.2.28",
+      "url": "https://github.com/angular/angular/releases/tag/v21.2.28",
+      "publishedAt": "2026-12-17T18:35:48.000Z",
+      "summary": "platform-server Commit Description update domino to latest version",
+      "sourceId": "angular-releases",
+      "sourceName": "Angular (GitHub Releases)",
+      "tech": "Angular",
+      "tags": []
+    },
+    {
+      "id": "tag:github.com,2008:Repository/36891867/v21.2.34",
+      "title": "21.2.34",
+      "url": "https://github.com/angular/angular-cli/releases/tag/v21.2.34",
+      "publishedAt": "2026-12-17T18:04:37.000Z",
+      "summary": "@angular/ssr Commit Description log errors thrown while destroying the platform reject backslashes and dot segments in request paths",
+      "sourceId": "angular-cli-releases",
+      "sourceName": "Angular CLI (GitHub Releases)",
+      "tech": "Angular",
+      "tags": []
+    },
+    {
+      "id": "tag:github.com,2008:Repository/24195339/v22.4.0-next.2",
+      "title": "22.4.0-next.2",
+      "url": "https://github.com/angular/angular/releases/tag/v22.4.0-next.2",
+      "publishedAt": "2026-12-17T18:01:25.000Z",
+      "summary": "common Commit Description do not fetch unloaded lazy images when NgOptimizedImage is destroyed compiler Commit Description parse a division after a postfix increment or decrement compiler-cli Commit Description collapse repeated path separators in preprocessor detect ɵNgFieldDirective from declaration-merged interface ",
+      "sourceId": "angular-releases",
+      "sourceName": "Angular (GitHub Releases)",
+      "tech": "Angular",
+      "tags": []
+    },
+    {
+      "id": "https://spring.io/blog/2026/12/17/spring-batch-6",
+      "title": "Spring Batch 6.1.1 and 6.0.7 available now!",
+      "url": "https://spring.io/blog/2026/12/17/spring-batch-6",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "spring-releases",
+      "sourceName": "Spring Blog (Releases)",
+      "tech": "Java",
+      "tags": []
+    },
+    {
+      "id": "https://spring.io/blog/2026/12/17/spring-data-2026-1-1-and-2026-0-4-and-2025-1-10-released",
+      "title": "Spring Data 2026.1.1, 2026.0.4 and 2025.1.10 released",
+      "url": "https://spring.io/blog/2026/12/17/spring-data-2026-1-1-and-2026-0-4-and-2025-1-10-released",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "spring-releases",
+      "sourceName": "Spring Blog (Releases)",
+      "tech": "Java",
+      "tags": []
+    },
+    {
+      "id": "https://spring.io/blog/2026/12/17/spring-ws-5-1-1-and-5-0-5-available-now",
+      "title": "Spring Web Services 5.1.1 and 5.0.5 available now",
+      "url": "https://spring.io/blog/2026/12/17/spring-ws-5-1-1-and-5-0-5-available-now",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "spring-releases",
+      "sourceName": "Spring Blog (Releases)",
+      "tech": "Java",
+      "tags": []
+    },
+    {
+      "id": "https://spring.io/blog/2026/12/17/spring-boot-4-2-1-available-now",
+      "title": "Spring Boot 4.2.1 available now",
+      "url": "https://spring.io/blog/2026/12/17/spring-boot-4-2-1-available-now",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "spring-releases",
+      "sourceName": "Spring Blog (Releases)",
+      "tech": "Java",
+      "tags": []
+    },
     {
       "id": "tag:github.com,2008:Repository/24195339/v22.3.4",
       "title": "22.3.4",
@@ -127,17 +215,6 @@
       "tags": []
     },
     {
-      "id": "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released",
-      "title": "Spring Tools 5.5.0 released",
-      "url": "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "spring-releases",
-      "sourceName": "Spring Blog (Releases)",
-      "tech": "Java",
-      "tags": []
-    },
-    {
       "id": "https://foojay.io/today/mongodb-extension-for-hibernate-orm-is-now-ga/",
       "title": "MongoDB Extension for Hibernate ORM Is Now GA: What Java Developers Should Know",
       "url": "https://foojay.io/today/mongodb-extension-for-hibernate-orm-is-now-ga/",
@@ -204,17 +281,6 @@
       "tags": []
     },
     {
-      "id": "tag:github.com,2008:Repository/24195339/v22.3.2",
-      "title": "22.3.2",
-      "url": "https://github.com/angular/angular/releases/tag/v22.3.2",
-      "publishedAt": "2026-12-01T22:05:31.000Z",
-      "summary": "animations Commit Description avoid closure over hostElement in createRenderer common Commit Description normalize the exponent when rounding carries in exponential notation preserve text fragments during same-path navigation compiler Commit Description correctly resolve references to arrow function parameters length-p",
-      "sourceId": "angular-releases",
-      "sourceName": "Angular (GitHub Releases)",
-      "tech": "Angular",
-      "tags": []
-    },
-    {
       "id": "https://foojay.io/today/spring-boot-4-2/",
       "title": "Spring Boot 4.2 Is Out. What Will Change If You Just Bump the Version?",
       "url": "https://foojay.io/today/spring-boot-4-2/",
@@ -262,39 +328,6 @@
       ]
     },
     {
-      "id": "https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now",
-      "title": "Spring AI 2.1.0 GA and 2.0.3 GA Available Now",
-      "url": "https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now",
-      "publishedAt": "2026-11-20T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "spring-releases",
-      "sourceName": "Spring Blog (Releases)",
-      "tech": "Java",
-      "tags": []
-    },
-    {
-      "id": "https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now",
-      "title": "Spring Boot 4.0.10 available now",
-      "url": "https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now",
-      "publishedAt": "2026-11-20T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "spring-releases",
-      "sourceName": "Spring Blog (Releases)",
-      "tech": "Java",
-      "tags": []
-    },
-    {
-      "id": "https://spring.io/blog/2026/11/20/spring-boot-4-1-3-available-now",
-      "title": "Spring Boot 4.1.3 available now",
-      "url": "https://spring.io/blog/2026/11/20/spring-boot-4-1-3-available-now",
-      "publishedAt": "2026-11-20T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "spring-releases",
-      "sourceName": "Spring Blog (Releases)",
-      "tech": "Java",
-      "tags": []
-    },
-    {
       "id": "tag:github.com,2008:Repository/36891867/v22.3.0",
       "title": "22.3.0",
       "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0",
@@ -311,28 +344,6 @@
       "url": "https://github.com/angular/angular-cli/releases/tag/v22.2.8",
       "publishedAt": "2026-11-18T21:07:50.000Z",
       "summary": "@schematics/angular Commit Description add a TODO for negated arrayWithExactContents in refactor-jasmine-vitest handle done callbacks in focused and skipped tests handle pending() in focused and skipped tests in refactor-jasmine-vitest preserve stub-by-default semantics for createSpy with an original function @angular/",
-      "sourceId": "angular-cli-releases",
-      "sourceName": "Angular CLI (GitHub Releases)",
-      "tech": "Angular",
-      "tags": []
-    },
-    {
-      "id": "tag:github.com,2008:Repository/24195339/v22.3.0",
-      "title": "22.3.0",
-      "url": "https://github.com/angular/angular/releases/tag/v22.3.0",
-      "publishedAt": "2026-11-18T19:26:45.000Z",
-      "summary": "compiler Commit Description report unknown property bindings on explicit ng-template elements avoid compilation errors for invalid tracking functions avoid producing type errors for invalid @let usages disallow attribute and property names starting with a colon stop suppressing non-iterable values in @for expression co",
-      "sourceId": "angular-releases",
-      "sourceName": "Angular (GitHub Releases)",
-      "tech": "Angular",
-      "tags": []
-    },
-    {
-      "id": "tag:github.com,2008:Repository/36891867/v22.3.0-rc.0",
-      "title": "22.3.0-rc.0",
-      "url": "https://github.com/angular/angular-cli/releases/tag/v22.3.0-rc.0",
-      "publishedAt": "2026-11-12T14:03:01.000Z",
-      "summary": "@angular/cli Commit Description fix pnpm-workspace.yaml sanitization when using pnpm patches report the worktree-local cache in ng cache info support array options defined in oneOf schemas @schematics/angular Commit Description use library builder and add entry-point schematic add the missing vi import for toHaveBeenCa",
       "sourceId": "angular-cli-releases",
       "sourceName": "Angular CLI (GitHub Releases)",
       "tech": "Angular",
@@ -719,17 +730,6 @@
       "url": "https://foojay.io/today/boxlang-1-9-0-released-production-ready-stability-and-enterprise-grade-reliability/",
       "publishedAt": "2026-01-12T11:16:19.000Z",
       "summary": "Houston, Texas – January 2025 – Ortus Solutions, a leading innovator in professional open-source development, today announced the release of BoxLang 1.9.0, a major stability and compatibility release focused on production-readiness. This release resolves over 50 critical bugs and introduces significant enhancements to ",
-      "sourceId": "foojay-release-notes",
-      "sourceName": "Foojay (Release Notes)",
-      "tech": "Java",
-      "tags": []
-    },
-    {
-      "id": "https://foojay.io/today/more-java-from-azul/",
-      "title": "More Java From Azul!",
-      "url": "https://foojay.io/today/more-java-from-azul/",
-      "publishedAt": "2025-12-10T17:14:23.000Z",
-      "summary": "Azul is a company focused purely on Java through builds of OpenJDK, in the form of Platform Core, and our high-performance Java platform (including JVM), Platform Prime. We build on these with Intelligence Cloud to deliver precise information about security vulnerabilities in running code, unused code and an inventory ",
       "sourceId": "foojay-release-notes",
       "sourceName": "Foojay (Release Notes)",
       "tech": "Java",
