@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-18T11:42:26.737Z",
+  "generatedAt": "2026-12-19T11:09:50.401Z",
   "items": [
+    {
+      "id": "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
+      "title": "Spring AI 2.1.1 and 2.0.4 Available Now",
+      "url": "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "spring-releases",
+      "sourceName": "Spring Blog (Releases)",
+      "tech": "Java",
+      "tags": []
+    },
+    {
+      "id": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
+      "title": "Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released",
+      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "spring-releases",
+      "sourceName": "Spring Blog (Releases)",
+      "tech": "Java",
+      "tags": []
+    },
+    {
+      "id": "https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released",
+      "title": "Spring Cloud 2026.0.1 (aka Paddington) Has Been Released",
+      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "spring-releases",
+      "sourceName": "Spring Blog (Releases)",
+      "tech": "Java",
+      "tags": []
+    },
+    {
+      "id": "https://spring.io/blog/2026/12/18/spring-amqp-4-2-1-available",
+      "title": "Spring AMQP 4.2.1, 4.1.4 and 4.0.8 Available",
+      "url": "https://spring.io/blog/2026/12/18/spring-amqp-4-2-1-available",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "summary": "",
+      "sourceId": "spring-releases",
+      "sourceName": "Spring Blog (Releases)",
+      "tech": "Java",
+      "tags": []
+    },
     {
       "id": "https://foojay.io/today/more-log4j2-2-2-0-released/",
       "title": "more-log4j2-2.2.0 has been released",
@@ -43,50 +87,6 @@
       "sourceId": "angular-releases",
       "sourceName": "Angular (GitHub Releases)",
       "tech": "Angular",
-      "tags": []
-    },
-    {
-      "id": "https://spring.io/blog/2026/12/17/spring-batch-6",
-      "title": "Spring Batch 6.1.1 and 6.0.7 available now!",
-      "url": "https://spring.io/blog/2026/12/17/spring-batch-6",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "spring-releases",
-      "sourceName": "Spring Blog (Releases)",
-      "tech": "Java",
-      "tags": []
-    },
-    {
-      "id": "https://spring.io/blog/2026/12/17/spring-data-2026-1-1-and-2026-0-4-and-2025-1-10-released",
-      "title": "Spring Data 2026.1.1, 2026.0.4 and 2025.1.10 released",
-      "url": "https://spring.io/blog/2026/12/17/spring-data-2026-1-1-and-2026-0-4-and-2025-1-10-released",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "spring-releases",
-      "sourceName": "Spring Blog (Releases)",
-      "tech": "Java",
-      "tags": []
-    },
-    {
-      "id": "https://spring.io/blog/2026/12/17/spring-ws-5-1-1-and-5-0-5-available-now",
-      "title": "Spring Web Services 5.1.1 and 5.0.5 available now",
-      "url": "https://spring.io/blog/2026/12/17/spring-ws-5-1-1-and-5-0-5-available-now",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "spring-releases",
-      "sourceName": "Spring Blog (Releases)",
-      "tech": "Java",
-      "tags": []
-    },
-    {
-      "id": "https://spring.io/blog/2026/12/17/spring-boot-4-2-1-available-now",
-      "title": "Spring Boot 4.2.1 available now",
-      "url": "https://spring.io/blog/2026/12/17/spring-boot-4-2-1-available-now",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "",
-      "sourceId": "spring-releases",
-      "sourceName": "Spring Blog (Releases)",
-      "tech": "Java",
       "tags": []
     },
     {
