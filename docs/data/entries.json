@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24T12:54:02.308Z",
+  "generatedAt": "2026-12-25T12:45:32.604Z",
   "items": [
     {
-      "id": "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
-      "title": "Spring AI 2.1.1 and 2.0.4 Available Now",
-      "url": "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "id": "https://spring.io/blog/2026/12/24/spring-kafka-4",
+      "title": "Spring for Apache Kafka 4.2.1, 4.1.4, and 4.0.10 Available",
+      "url": "https://spring.io/blog/2026/12/24/spring-kafka-4",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
       "summary": "",
       "sourceId": "spring-releases",
       "sourceName": "Spring Blog (Releases)",
@@ -13,9 +13,9 @@
       "tags": []
     },
     {
-      "id": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
-      "title": "Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released",
-      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
+      "id": "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
+      "title": "Spring AI 2.1.1 and 2.0.4 Available Now",
+      "url": "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "summary": "",
       "sourceId": "spring-releases",
@@ -35,9 +35,9 @@
       "tags": []
     },
     {
-      "id": "https://spring.io/blog/2026/12/18/spring-amqp-4-2-1-available",
-      "title": "Spring AMQP 4.2.1, 4.1.4 and 4.0.8 Available",
-      "url": "https://spring.io/blog/2026/12/18/spring-amqp-4-2-1-available",
+      "id": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
+      "title": "Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released",
+      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "summary": "",
       "sourceId": "spring-releases",
