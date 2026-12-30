@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:58:49.637Z",
+  "generatedAt": "2026-12-30T13:17:41.028Z",
   "items": [
     {
       "id": "https://spring.io/blog/2026/12/24/spring-kafka-4",
@@ -24,9 +24,9 @@
       "tags": []
     },
     {
-      "id": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
-      "title": "Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released",
-      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
+      "id": "https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released",
+      "title": "Spring Cloud 2026.0.1 (aka Paddington) Has Been Released",
+      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "summary": "",
       "sourceId": "spring-releases",
@@ -35,9 +35,9 @@
       "tags": []
     },
     {
-      "id": "https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released",
-      "title": "Spring Cloud 2026.0.1 (aka Paddington) Has Been Released",
-      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released",
+      "id": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
+      "title": "Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released",
+      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "summary": "",
       "sourceId": "spring-releases",
